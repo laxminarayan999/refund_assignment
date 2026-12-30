@@ -1,0 +1,6 @@
+[project]
+name = "chai-corner-cafe-refunds"
+version = "0.1.0"
+description = "Customer refund decision rules for Chai Corner Café, per Cafe refund SOP.pdf"
+requires-python = ">=3.10"
+dependencies = []

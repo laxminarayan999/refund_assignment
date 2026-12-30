@@ -1,0 +1,11 @@
+# Business SOP document (kept local only)
+Cafe refund SOP.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
